@@ -1,7 +1,6 @@
 from google import genai
-import os
 
-client = genai.Client(api_key=os.getenv('GEMINI_API_KEY'))
+client = genai.Client()
 
 while True:
     prompt = input("Enter a prompt (or 'quit' to exit): ")
